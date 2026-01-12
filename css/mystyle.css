@@ -1,0 +1,131 @@
+    .menu {
+    position: fixed;      
+    top: 0;               
+    left: 0;
+    width: 100%;          
+    background-color: darkcyan;
+    padding: 15px;
+    text-align: center;
+    }
+
+    .menu a {
+    color: white;
+    margin: 0 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    }
+
+    .lien-bouton{
+    display: inline-block;
+    background-color: black;
+    color: darkcyan;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 5px;
+
+    transition: background-color 0.3s ease;
+
+    }
+    .lien-bouton:hover {
+    background-color: black;
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgb(0, 0, 0);
+    }
+
+        h1 {
+            color:black;
+            background-color:darkcyan;
+            text-align: center;
+            font-size: 24px;
+            border: 2px solid black;
+            font-weight: bold;
+            }
+        h2 {
+            color:black;
+            background-color:steelblue;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 24px;
+            border: 2px solid black;
+            }
+        h3 {
+            color:black;
+            background-color:dodgerblue;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 24px;
+            border: 2px solid black;
+            }
+        p {
+            color:white;
+            background-color:skyblue;
+            font-family: Arial, Helvetica, sans-serif;
+            padding:22px;
+            margin:40px;
+            font-size: 24px;
+            border-radius: 10px;
+            }
+        table{
+            color:white;
+            background-color:skyblue;
+            font-family: Arial, Helvetica, sans-serif;
+            padding:22px;
+            margin:40px;
+            font-size: 24px;
+            border-radius: 10px;
+        }
+        blockquote {
+            color:white;
+            background-color:skyblue;
+            font-family: Arial, Helvetica, sans-serif;
+            padding:22px;
+            margin:40px;
+            font-size: 24px;
+            border-radius: 10px;
+        }
+        ol {
+            color:white;
+            background-color:skyblue;
+            font-family: Arial, Helvetica, sans-serif;
+            padding:35px;
+            margin:40px;
+            font-size: 24px;
+            border-radius: 10px;
+        }
+        ul {
+            color:white;
+            background-color:skyblue;
+            font-family: Arial, Helvetica, sans-serif;
+            padding:30px;
+            margin:40px;
+            font-size: 24px;
+            border-radius: 10px;
+        }
+    body{
+    background-image: url(../images/map2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-color: #072007;
+    background-attachment: fixed;
+    max-height: 100vh;
+    margin-left: 100px;
+    margin-right: 100px;
+    }
+
+    .footer {
+    position: fixed;      
+    bottom: 0;               
+    left: 0;
+    width: 100%;          
+    background-color: darkcyan;
+    padding: 15px;
+    text-align: center;
+    }
+
+    .footer a {
+    color: white;
+    margin: 0 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    }
